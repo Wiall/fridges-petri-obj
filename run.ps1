@@ -1,7 +1,7 @@
 # Збирання та запуск без Maven (потрібен лише JDK 21+). Запуск з кореня проєкту:
-#   .\run.ps1                 - верифікація моделі (fridges.VerificationMain)
+#   .\run.ps1                 - усі етапи дослідження (fridges.RunAll)
 #   .\run.ps1 VerificationMain - окремий етап
-param([string]$Main = "VerificationMain")
+param([string]$Main = "RunAll")
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 $cp = "lib\petri-math-2.6.0.jar;lib\slf4j-api-2.0.17.jar"
