@@ -42,7 +42,10 @@ public final class FridgeModel {
 
     public static RunResult run(Params p, double simTime, double warmUp) {
         SimModel m = build(p, warmUp);
+        Verification.Rules rules = Verification.attach(m, p);
         m.run(simTime);
+        List<String> v = Verification.violations(m, p, rules);
+        if (!v.isEmpty()) throw new IllegalStateException("Порушено умови коректності для " + p + ": " + v);
         return result(m);
     }
 
