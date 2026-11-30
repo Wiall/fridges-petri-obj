@@ -6,80 +6,12 @@
     </name>
     <page id="object0">
       <name>
-        <text>Generator</text>
-      </name>
-      <toolspecific tool="PetriObjModel" version="2.8.1">
-        <petriObject contentVisible="true" height="267" index="0" modelId="o_ab296aa30051492e94f1513cd407011b" name="Generator" priority="0" width="282" x="-352" y="-285"/>
-      </toolspecific>
-      <place id="p-p1-b1079292">
-        <name>
-          <text>Gen</text>
-        </name>
-        <initialMarking>
-          <text>1</text>
-        </initialMarking>
-        <graphics>
-          <position x="-297" y="-103"/>
-        </graphics>
-      </place>
-      <place id="p-p2-c4b93e77">
-        <name>
-          <text>Demand</text>
-        </name>
-        <graphics>
-          <position x="-138" y="-103"/>
-        </graphics>
-      </place>
-      <place id="p-p1-31a86bb1">
-        <name>
-          <text>Total</text>
-        </name>
-        <graphics>
-          <position x="-143" y="-188"/>
-        </graphics>
-      </place>
-      <transition id="t-t1-20ee1d98">
-        <name>
-          <text>Arrival</text>
-        </name>
-        <toolspecific tool="PetriObjModel" version="2.8.1">
-          <timeDelay>0.2</timeDelay>
-          <delayMeanValue>0.2</delayMeanValue>
-          <distribution>exp</distribution>
-        </toolspecific>
-        <graphics>
-          <position x="-215" y="-103"/>
-        </graphics>
-      </transition>
-      <arc id="arc-dc06f8e8" source="p-p1-b1079292" target="t-t1-20ee1d98">
-        <inscription>
-          <text>1</text>
-        </inscription>
-      </arc>
-      <arc id="arc-1838f412" source="t-t1-20ee1d98" target="p-p2-c4b93e77">
-        <inscription>
-          <text>1</text>
-        </inscription>
-      </arc>
-      <arc id="arc-23e7f37f" source="t-t1-20ee1d98" target="p-p1-b1079292">
-        <inscription>
-          <text>1</text>
-        </inscription>
-      </arc>
-      <arc id="arc-38e47830" source="t-t1-20ee1d98" target="p-p1-31a86bb1">
-        <inscription>
-          <text>1</text>
-        </inscription>
-      </arc>
-    </page>
-    <page id="object1">
-      <name>
         <text>Stock</text>
       </name>
       <toolspecific tool="PetriObjModel" version="2.8.1">
-        <petriObject contentVisible="true" height="785" index="1" modelId="o_1581d23e86c5470caaac8ffb53e48861" name="Stock" priority="0" width="919" x="-52" y="-567"/>
+        <petriObject contentVisible="true" height="785" index="0" modelId="o_1581d23e86c5470caaac8ffb53e48861" name="Stock" priority="0" width="919" x="-52" y="-567"/>
       </toolspecific>
-      <referencePlace id="p-p1-0dc63921" ref="p-p2-c4b93e77">
+      <referencePlace id="p-p1-0dc63921" ref="p-p2-23adf801">
         <name>
           <text>Demand</text>
         </name>
@@ -165,7 +97,7 @@
           <priority>3</priority>
         </toolspecific>
         <graphics>
-          <position x="177" y="-331"/>
+          <position x="179" y="-331"/>
         </graphics>
       </transition>
       <transition id="t-t2-dc078d19">
@@ -185,7 +117,7 @@
           <probability>0.8</probability>
         </toolspecific>
         <graphics>
-          <position x="611" y="130"/>
+          <position x="614" y="130"/>
         </graphics>
       </transition>
       <transition id="t-t4-62949d3a">
@@ -197,7 +129,7 @@
           <probability>0.2</probability>
         </toolspecific>
         <graphics>
-          <position x="610" y="-31"/>
+          <position x="613" y="-31"/>
         </graphics>
       </transition>
       <transition id="t-t5-3fe230fe">
@@ -208,7 +140,7 @@
           <priority>4</priority>
         </toolspecific>
         <graphics>
-          <position x="485" y="-208"/>
+          <position x="487" y="-208"/>
         </graphics>
       </transition>
       <transition id="t-t6-103e0e68">
@@ -219,7 +151,7 @@
           <priority>1</priority>
         </toolspecific>
         <graphics>
-          <position x="383" y="-451"/>
+          <position x="384" y="-451"/>
         </graphics>
       </transition>
       <arc id="arc-4d3729d0" source="p-p1-0dc63921" target="t-t1-698b213b">
@@ -308,12 +240,12 @@
         </inscription>
       </arc>
     </page>
-    <page id="object2">
+    <page id="object1">
       <name>
         <text>Reviewer</text>
       </name>
       <toolspecific tool="PetriObjModel" version="2.8.1">
-        <petriObject contentVisible="true" height="637" index="2" modelId="o_8935b2f1e3fe456cacb30911ca00eba7" name="Reviewer" priority="0" width="827" x="882" y="-560"/>
+        <petriObject contentVisible="true" height="637" index="1" modelId="o_8935b2f1e3fe456cacb30911ca00eba7" name="Reviewer" priority="0" width="827" x="882" y="-560"/>
       </toolspecific>
       <place id="p-p1-08279113">
         <name>
@@ -413,7 +345,7 @@
           <priority>2</priority>
         </toolspecific>
         <graphics>
-          <position x="1314" y="-189"/>
+          <position x="1315" y="-189"/>
         </graphics>
       </transition>
       <transition id="t-t3-1648fdf5">
@@ -432,7 +364,7 @@
           <priority>1</priority>
         </toolspecific>
         <graphics>
-          <position x="1544" y="-314"/>
+          <position x="1545" y="-314"/>
         </graphics>
       </transition>
       <transition id="t-t5-8f434379">
@@ -525,12 +457,12 @@
         </inscription>
       </arc>
     </page>
-    <page id="object3">
+    <page id="object2">
       <name>
         <text>Supplier</text>
       </name>
       <toolspecific tool="PetriObjModel" version="2.8.1">
-        <petriObject contentVisible="true" height="243" index="3" modelId="o_a8fa6fbae7234027982999ca2247f76d" name="Supplier" priority="0" width="393" x="702" y="-839"/>
+        <petriObject contentVisible="true" height="243" index="2" modelId="o_a8fa6fbae7234027982999ca2247f76d" name="Supplier" priority="0" width="393" x="702" y="-839"/>
       </toolspecific>
       <referencePlace id="p-p1-02aa96e9" ref="p-p5-1a36a122">
         <name>
@@ -590,12 +522,80 @@
         </inscription>
       </arc>
     </page>
+    <page id="object3">
+      <name>
+        <text>Generator</text>
+      </name>
+      <toolspecific tool="PetriObjModel" version="2.8.1">
+        <petriObject contentVisible="true" height="266" index="3" modelId="o_f70e298447cf408785f25eaf5b0973c2" name="Generator" priority="0" width="304" x="-370" y="-282"/>
+      </toolspecific>
+      <place id="p-p1-964dd3be">
+        <name>
+          <text>Gen</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="-324" y="-101"/>
+        </graphics>
+      </place>
+      <place id="p-p2-23adf801">
+        <name>
+          <text>Demand</text>
+        </name>
+        <graphics>
+          <position x="-134" y="-103"/>
+        </graphics>
+      </place>
+      <place id="p-p3-6d37a8c1">
+        <name>
+          <text>Total</text>
+        </name>
+        <graphics>
+          <position x="-157" y="-192"/>
+        </graphics>
+      </place>
+      <transition id="t-t1-1408c126">
+        <name>
+          <text>Arrival</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>0.2</timeDelay>
+          <delayMeanValue>0.2</delayMeanValue>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="-230" y="-102"/>
+        </graphics>
+      </transition>
+      <arc id="arc-0bfba655" source="p-p1-964dd3be" target="t-t1-1408c126">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="arc-5d095ed2" source="t-t1-1408c126" target="p-p1-964dd3be">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="arc-4105a0ce" source="t-t1-1408c126" target="p-p2-23adf801">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="arc-76e82e55" source="t-t1-1408c126" target="p-p3-6d37a8c1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+    </page>
     <toolspecific tool="PetriObjModel" version="2.8.1">
       <petriObjectLinks>
-        <link sourceElement="0" sourceElementId="p-p1-0dc63921" sourceObject="1" targetElement="1" targetElementId="p-p2-c4b93e77" targetObject="0" type="placeFusion"/>
-        <link sourceElement="3" sourceElementId="p-p4-1c07ef18" sourceObject="2" targetElement="8" targetElementId="p-p1-8d82275e" targetObject="1" type="placeFusion"/>
-        <link sourceElement="0" sourceElementId="p-p1-02aa96e9" sourceObject="3" targetElement="4" targetElementId="p-p5-1a36a122" targetObject="2" type="placeFusion"/>
-        <link sourceElement="1" sourceElementId="p-p2-92226694" sourceObject="3" targetElement="4" targetElementId="p-p4-c8736995" targetObject="1" type="placeFusion"/>
+        <link sourceElement="3" sourceElementId="p-p4-1c07ef18" sourceObject="1" targetElement="8" targetElementId="p-p1-8d82275e" targetObject="0" type="placeFusion"/>
+        <link sourceElement="0" sourceElementId="p-p1-02aa96e9" sourceObject="2" targetElement="4" targetElementId="p-p5-1a36a122" targetObject="1" type="placeFusion"/>
+        <link sourceElement="1" sourceElementId="p-p2-92226694" sourceObject="2" targetElement="4" targetElementId="p-p4-c8736995" targetObject="0" type="placeFusion"/>
+        <link sourceElement="0" sourceElementId="p-p1-0dc63921" sourceObject="0" targetElement="1" targetElementId="p-p2-23adf801" targetObject="3" type="placeFusion"/>
       </petriObjectLinks>
     </toolspecific>
   </net>
